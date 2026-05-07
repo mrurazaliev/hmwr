@@ -1,0 +1,236 @@
+*
+{
+margin: 0px;
+font-family: sans-serif;
+}
+.divlinks
+{
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    color: black;
+    font-weight: 500;
+}
+header
+{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-left: 50px;
+    margin-right: 50px;
+    justify-content: space-between;
+}
+.divlogo
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.divbiuldings
+{
+    width: 450px;
+    margin-left: 60px;
+    display: flex;
+     padding-top: 200px;
+}
+.sec1
+{
+    width: 100%;
+    height: 600px;
+    background-image: url(./images/522e6a5f380cba7232041d621d835a77aaeaf072.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.features
+{
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    width: 300px;
+    text-align: center;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    padding-top: 10px;
+}
+.divnext
+{
+    display: flex;
+}
+.card
+{
+    width: 200px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    border: 1px solid rgba(166, 166, 166, 0.454) ;
+}
+.divcards{
+  margin-top: 50px;
+  margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.divimg
+{
+    width: 65%;
+    padding: 100px;
+    position: relative;
+}
+.text
+{
+    position: absolute;
+    top: 200px;
+    right: -50px;
+    width: 300px;
+    background-color: #2947A9;
+    padding: 20px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.cart
+{
+    width: 200px;
+    height: 150px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgb(201, 201, 201);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+}
+.cart2
+{
+    width: 200px;
+    height: 150px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgb(201, 201, 201);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    background-color: #2947A9;
+    
+}
+.divcart
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 100px;
+    margin-right: 100px;
+      gap: 50px;
+      margin-top: 50px;
+      margin-bottom: 50px;
+}
+.divmayda
+{
+    height: 200px;
+    background-image: url(./images/f00572a9e4c1d924a7af45ea22ff31a554b4eee0.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #0000009a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.divconsul
+{
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+    row-gap: 20px;
+}
+.btn
+{
+    width: 200px;
+    height: 40px;
+    background: none;
+    color: rgba(92, 21, 21, 0.621);
+    font-size: 15px;
+
+}
+.divproject
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    padding: 20px;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+.carta
+{
+    background-color: #2947A9;
+    width: 300px;
+}
+.ca
+{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    height: 50px;
+}
+.divcartaho
+{
+    display: flex;
+    width: 700px;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 200px;
+}
+.sec6
+{
+    display: flex;
+    justify-content: space-between;
+}
+.sec7
+{
+    background-color: #F6F8F7;
+}
+.divcontact
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.pp
+{
+    display: flex;
+    gap: 10px;
+}
+.div2
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.foot
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+}
+.last
+{
+    background-color: #2947A9;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
